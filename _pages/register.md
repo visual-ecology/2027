@@ -41,6 +41,10 @@ excerpt: "How to register for the conference, fees and key dates."
       Abstracts are scored blind based on scope, novelty and rigour. They are then ranked and unblinded, and checked for balance in gender, career stage, and geographic coverage, with minor ranking shifts being used to achieve a balance.
     </p>
 
+    <p>
+      <strong>Please note:</strong> Abstract submission and conference registration are separate processes. If you intend to present a talk or poster, you must also complete the conference registration form, regardless of whether you have already submitted an abstract.
+    </p>
+
     <a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=G96VzPWXk0-0uv5ouFLPkXOOqrNLWT5DhkJpTThP02JUQzlCOVgwRTI3MjRCU0lDVkxUOUdOMTlFMy4u"
        class="oxford-button"
        target="_blank"
