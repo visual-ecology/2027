@@ -16,9 +16,9 @@ venue:
 
 # status: "soon" (not open yet), "open" or "closed" — controls the Register button.
 registration:
-  status: "soon"
+  status: "open"
   url: ""                        # external booking form (e.g. university online store)
-  opens: "TBC"
+  opens: ""
 
 # Shown on the homepage and Register page, in this order.
 key_dates:
