@@ -48,3 +48,21 @@
   host: "University of Bristol"
   url: "https://camolab.com/"
   note: "CamoCon"
+  
+- year: "2009"
+  location: "Regensburg"
+  host: "Animal Visual Ecology Symposium at ECVP 09"
+  url: "https://www.theava.net/meetings.php?s=ava-meeting-in-regensburg"
+  note: "AVA Meeting in Regensburg"
+
+- year: "2008"
+  location: "Cambridge"
+  host: "University of Cambridge"
+  url: "https://www.theava.net/meetings.php?s=ava-animal-vision-meeting-at-university-of-cambridge"
+  note: "AVA Animal Vision Meeting"
+
+- year: "2005"
+  location: "Sussex"
+  host: "University of Sussex"
+  url: "https://www.theava.net/meetings.php?s=ava-animal-vision-meeting-at-university-of-sussex"
+  note: "AVA Animal Vision Meeting"    
