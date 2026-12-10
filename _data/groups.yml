@@ -17,7 +17,7 @@
 
 - name: "Evolutionary & Sensory Ecology - Swansea"
   url: "https://www.swansea.ac.uk/bioscience/research-and-impact/evolutionary-and-sensory-ecology-lab-ease/"
-  logo: ""
+  logo: "/assets/logos/EASELab-logo.png"
   description: "A research group led by Will Allen investigating sensory systems, signalling, camouflage and life history, at scales from single organisms to global systems, based at the University of Swansea"
 
 - name: "Bristol Vision Institute"
